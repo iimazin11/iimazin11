@@ -1,7 +1,7 @@
 {
- "key": "d75d3092",
+ "key": "9214c84a",
  "stars": 34,
- "contributions": 1378,
+ "contributions": 1326,
  "repos": 17,
  "followers": 13,
  "languages": [
@@ -101,9 +101,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -112,7 +116,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 58
  },
  "pins": [
