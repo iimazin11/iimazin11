@@ -1,5 +1,5 @@
 {
- "key": "eaab400f",
+ "key": "5d1e40d0",
  "stars": 34,
  "contributions": 1326,
  "repos": 17,
@@ -121,9 +121,13 @@
    {
     "c": 0,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
