@@ -1,7 +1,7 @@
 {
- "key": "24ab2bb1",
+ "key": "4540594a",
  "stars": 34,
- "contributions": 1326,
+ "contributions": 1274,
  "repos": 17,
  "followers": 13,
  "languages": [
@@ -101,9 +101,13 @@
    {
     "c": 0,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
