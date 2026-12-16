@@ -1,5 +1,5 @@
 {
- "key": "aa79821c",
+ "key": "6fc754da",
  "stars": 34,
  "contributions": 1239,
  "repos": 17,
@@ -163,7 +163,7 @@
    "url": "https://github.com/minecraft-linux/mcpelauncher-manifest",
    "text": "The main repository for the Linux and Mac OS Bedrock edition Minecraft launcher.",
    "fork": false,
-   "stars": 1740,
+   "stars": 1742,
    "language": "CMake",
    "topics": [
     "minecraft",
