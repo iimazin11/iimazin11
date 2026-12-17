@@ -1,5 +1,5 @@
 {
- "key": "ff936c3c",
+ "key": "3c22464a",
  "stars": 34,
  "contributions": 1239,
  "repos": 17,
@@ -167,7 +167,7 @@
    "url": "https://github.com/minecraft-linux/mcpelauncher-manifest",
    "text": "The main repository for the Linux and Mac OS Bedrock edition Minecraft launcher.",
    "fork": false,
-   "stars": 1741,
+   "stars": 1740,
    "language": "CMake",
    "topics": [
     "minecraft",
@@ -278,6 +278,15 @@
    "topics": []
   },
   {
+   "name": "mihon",
+   "url": "https://github.com/iimazin11/mihon",
+   "text": "Free and open source manga reader for Android",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
    "name": "haunt-oauth2",
    "url": "https://github.com/iimazin11/haunt-oauth2",
    "text": "",
@@ -297,15 +306,6 @@
     "discord",
     "discordapi"
    ]
-  },
-  {
-   "name": "mihon",
-   "url": "https://github.com/iimazin11/mihon",
-   "text": "Free and open source manga reader for Android",
-   "fork": true,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
   },
   {
    "name": "discord-apis-redirects",
